@@ -13,3 +13,4 @@ time,command,commit,solution_sha,outcome
 2026-12-12T12:32:14+07:00,guard,3e60745,35da3e826a4b,"lần 2, chọn none, eval 3/5, 20 s"
 2026-12-12T12:34:31+07:00,stale,3e60745,35da3e826a4b,"lần 2, 75 s"
 2026-12-12T12:38:36+07:00,handback,3e60745,35da3e826a4b,"lần 2, 25/25 eval tới đích, 39 s"
+2026-12-12T17:38:46+07:00,guard --fallback,b100154,35da3e826a4b,"lần 3, chọn none, eval 3/5, 35 s"
