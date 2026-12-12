@@ -1,0 +1,12 @@
+time,command,commit,solution_sha,outcome
+2026-12-12T17:47:03+07:00,predict A,b100154,99d1b84fe623,169 ký tự
+2026-12-12T17:47:04+07:00,tau,b100154,99d1b84fe623,"lần 1, chọn tau 0.02, eval 4/5, 0 s"
+2026-12-12T17:47:04+07:00,predict B,b100154,99d1b84fe623,147 ký tự
+2026-12-12T17:47:06+07:00,margin --repair,b100154,99d1b84fe623,"lần 1, chọn margin 0.0, eval 4/5, 1 s"
+2026-12-12T17:47:53+07:00,predict C,b100154,99d1b84fe623,173 ký tự
+2026-12-12T17:49:19+07:00,arm,b100154,99d1b84fe623,"lần 1, chọn body_guard_tau, eval 5/5, 86 s"
+2026-12-12T17:50:40+07:00,predict E,b100154,99d1b84fe623,189 ký tự
+2026-12-12T17:50:41+07:00,handback --operator,b100154,99d1b84fe623,"lần 1, 22/25 eval tới đích, 1 s"
+2026-12-12T17:51:46+07:00,ensemble,b100154,99d1b84fe623,"AUROC ksample 0.84 acc –, 14 s"
+2026-12-12T17:51:47+07:00,jerk,b100154,99d1b84fe623,switch 0.0672 boundary 0.0477
+2026-12-12T17:52:00+07:00,latency,b100154,99d1b84fe623,this_cpu 0.159 ms -> d 1

@@ -1,0 +1,6 @@
+tau,n_exec,jerk_switch,jerk_boundary,n_switch,n_boundary,seed,status,success,collision,reported_status,n_chunks,takeovers,trig_uncertainty,trig_guard,faults_run,samples_drawn,handbacks,steps,n_segments,min_clearance
+0.02,8,,0.0492978,0,1,10673095621016972148,goal,1,0,goal,2,0,0,0,0,10,0,16,0,0.0214868
+0.02,8,0.0743522,0.0465152,2,1,12142119180177824893,goal,1,0,goal,2,1,0,1,0,10,1,18,1,0.0467026
+0.02,8,0.06,0.0482539,2,1,16701519927114446099,goal,1,0,goal,2,2,0,2,0,10,1,18,2,0.0564245
+0.02,8,,0.0531931,0,1,18067416073605525069,goal,1,0,goal,2,0,0,0,0,10,0,16,0,0.00700901
+0.02,8,,0.041359,0,1,17253634368599198255,goal,1,0,goal,2,0,0,0,0,10,0,16,0,0.0261733
